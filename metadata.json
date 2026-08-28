@@ -1,0 +1,6 @@
+{
+  "name": "WindSync",
+  "description": "AI-Powered Renewable Energy Management Platform for Indian MSMEs featuring Tulip VAWT Digital Twin, Smart Grid, Battery Passport, IoT Live Monitoring & Predictive Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
